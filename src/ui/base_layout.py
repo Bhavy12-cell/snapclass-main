@@ -61,12 +61,10 @@ def style_background_dashboard():
 
 def hide_streamlit_elements():
     st.markdown("""
-    <style>
-        #MainMenu,
-        footer,
-        header {
-            visibility: hidden;
-        }
+    <style> 
+#    #MainMenu, footer, header{
+#    visiblity: hidden;
+#    }
 
         .block-container {
             max-width: 100% !important;
@@ -102,7 +100,7 @@ def hide_streamlit_elements():
         button[kind="primary"],
         button[kind="secondary"] {
             border-radius: 1.5rem !important;
-            background: #8B5CF6 !important;
+            background-color: #8B5CF6 !important;
             color: white !important;
             padding: 9px 9px !important;
             border: none !important;
@@ -111,7 +109,7 @@ def hide_streamlit_elements():
 
         button[kind="tertiary"] {
             border-radius: 1.5rem !important;
-            background: black !important;
+            background-color: black !important;
             color: white !important;
             padding: 10px 20px !important;
             border: none !important;

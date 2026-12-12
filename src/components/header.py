@@ -1,31 +1,25 @@
 import streamlit as st
-import os
-import base64
 
 
 def header_home():
-    logo_path = os.path.join("assets", "logo.png")
 
-    if not os.path.exists(logo_path):
-        st.error(f"❌ File not found: {logo_path}")
-        return
-
-    with open(logo_path, "rb") as f:
-        logo_base64 = base64.b64encode(f.read()).decode()
+    logo_url = "https://i.ibb.co/YTYGn5qV/logo.png"
 
     st.markdown(f"""
-        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; margin-bottom:30px; margin-top:30px">
-            <img src="data:image/png;base64,{logo_base64}"
-                 style="height:100px; width:auto; border:none; outline:none; box-shadow:none; display:block;" />
-            <div style="
-                text-align:center;
-                color:#E0E3FF;
-                font-family:'Climate Crisis', sans-serif;
-                font-size: 3.5rem;
-                line-height: 1.1;
-                margin-top: 10px;
-            ">
-                SNAP<br/>CLASS
-            </div>
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; margin-bottom:30px;">
+            <img src="{logo_url}" style="height:100px;">
+            <h1 style="text-align:center; color:#E0E3FF">SNAP<br/>CLASS</h1>
+        </div>
+    """, unsafe_allow_html=True)
+
+
+def header_dashboard():
+
+    logo_url = "https://i.ibb.co/YTYGn5qV/logo.png"
+
+    st.markdown(f"""
+        <div style="display:flex; align-items:center; justify-content:center; gap:10px;">
+            <img src="{logo_url}" style="height:85px;">
+            <h2 style="text-align:left; color:#5865F2">SNAP<br/>CLASS</h2>
         </div>
     """, unsafe_allow_html=True)
